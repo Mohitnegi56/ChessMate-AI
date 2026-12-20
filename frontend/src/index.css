@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { min-height: 100%; }
+body { @apply bg-jet text-zinc-200 font-sans antialiased; font-variant-numeric: tabular-nums; }
+h1, h2, h3, h4 { @apply font-display text-white; letter-spacing: -0.02em; }
+:focus-visible { outline: 2px solid theme('colors.cerulean.400'); outline-offset: 2px; border-radius: 6px; }
+::selection { background: theme('colors.rose.500'); color: white; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+
+@layer components {
+  .card { @apply rounded-xl border border-line bg-panel p-5; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-40; }
+  .btn-primary { @apply btn bg-rose-500 text-white hover:bg-rose-400; }
+  .btn-blue { @apply btn bg-cerulean-500 text-white hover:bg-cerulean-400; }
+  .btn-ghost { @apply btn border border-line bg-transparent text-zinc-200 hover:border-cerulean-500 hover:text-white; }
+  .input { @apply w-full rounded-lg border border-line bg-raised px-3 py-2 text-sm text-white placeholder:text-mute focus:border-cerulean-500 focus:outline-none; }
+  .label { @apply mb-1.5 block text-sm font-medium text-zinc-300; }
+  .muted { @apply text-sm text-mute; }
+}

@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.db
+node_modules/
+dist/
+.ipynb_checkpoints/
+.pytest_cache/
+# generated ML artefacts (regenerate with the notebooks)
+ml/data/*
+ml/checkpoints/*
+ml/models/*
+ml/evaluation/*
+!ml/data/.gitkeep
+!ml/checkpoints/.gitkeep
+!ml/models/.gitkeep
+!ml/evaluation/.gitkeep
+# Stockfish binaries
+stockfish/*
+!stockfish/README.txt
+
+!ml/models/chessmind_best.pt
+!ml/evaluation/metrics.json
+!ml/evaluation/training_history.json

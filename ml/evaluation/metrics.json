@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-20T08:34:11.300378+00:00",
+  "dataset": {
+    "source": "self-generated with Stockfish + python-chess (no external dataset)",
+    "stockfish": "Stockfish 19",
+    "label_depth": 8,
+    "splits": {
+      "train": 13989,
+      "val": 3009,
+      "test": 3002
+    },
+    "split_method": "by game_id (no game appears in two splits)"
+  },
+  "model": {
+    "config": {
+      "channels": 64,
+      "blocks": 6,
+      "planes": 19,
+      "policy_size": 4168
+    },
+    "parameters": 4761521,
+    "best_epoch": 5,
+    "trained_at": "2026-12-20T08:29:22.524273+00:00"
+  },
+  "test": {
+    "top1": 0.160226508975029,
+    "top3": 0.33144569396972656,
+    "top5": 0.42771485447883606,
+    "top1_unmasked": 0.12425050139427185,
+    "top3_unmasked": 0.2435043305158615,
+    "top5_unmasked": 0.315456360578537,
+    "policy_loss": 5.897664546966553,
+    "policy_loss_legal_masked": 4.974494457244873,
+    "value_loss_mse": 0.43989455699920654,
+    "value_mae": 0.48343217372894287,
+    "value_sign_agreement": 0.7171885371208191,
+    "random_legal_baseline_top1": 0.04931769107031187
+  },
+  "by_phase": {
+    "endgame": {
+      "positions": 140,
+      "top1": 0.16428571939468384
+    },
+    "middlegame": {
+      "positions": 1826,
+      "top1": 0.10843373835086823
+    },
+    "opening": {
+      "positions": 1036,
+      "top1": 0.2509652376174927
+    }
+  },
+  "latency": {
+    "mean_ms": 10.494887999957427,
+    "p50_ms": 7.622749981237575,
+    "p95_ms": 20.555990011780505,
+    "runs": 200,
+    "device": "cpu"
+  },
+  "notes": [
+    "Labels are Stockfish's decisions at a fixed depth; accuracy measures agreement with that engine, not objective chess strength.",
+    "Metrics come from the held-out test games of this self-generated dataset only."
+  ]
+}
