@@ -1,5 +1,7 @@
 # ChessMind AI
 
+**Live app:** [ChessMate AI](https://chess-mate-ai.vercel.app/)
+
 A hybrid chess application: a **custom PyTorch policy/value network** trained on **self-generated Stockfish-labelled data** (no external chess dataset), the **Stockfish** engine, and a **hybrid mode** that combines both. Interactive play, position analysis, game review and model reports in a React interface.
 
 > **Honest scope note.** Training labels are Stockfish's decisions at a fixed search depth. The network learns to imitate that depth-limited engine; it does not discover chess strategy by itself. All metrics shown in the app come from `ml/evaluation/metrics.json`, which is written by the evaluation notebook. Until you train a model, the app says so instead of showing numbers.
